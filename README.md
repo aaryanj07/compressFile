@@ -94,8 +94,9 @@ This project provides a web-based tool for compressing and decompressing files u
 ### Decoding Files
     - After encoding a file, the Download Encoded File link will appear.
     - Click the link to download the encoded file (encoded.huf).
+   
     - Click the Decode File button to decompress the encoded file using Huffman decoding.
     - After decoding, the Download Decoded File link will appear for downloading the decoded file(`decoded.txt`).
    
 
-
+- Updated recently.
